@@ -10,5 +10,5 @@ An express app object
 
 ## Web hooks
 
-* / - home page
+* [GET] / - home page
  
