@@ -1,2 +1,2 @@
-To find docs, clone the project and open docs/index.html.
+To find docs, clone the project and open apidoc/index.html.
 
